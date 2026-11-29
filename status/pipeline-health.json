@@ -1,17 +1,17 @@
 {
   "schema": "msds-data.pipeline_health.v1",
-  "generated_at_utc": "2026-11-29T17:40:16Z",
+  "generated_at_utc": "2026-11-29T23:58:10Z",
   "ok": true,
   "wu_stale": false,
   "daily_stale": false,
   "uogw_casey_wu_stale": true,
-  "wu_age_hours": 0.49,
-  "temp_f": 47.7,
-  "wu_collected_at_utc": "2026-11-29T17:11:08Z",
+  "wu_age_hours": 0.63,
+  "temp_f": 44.6,
+  "wu_collected_at_utc": "2026-11-29T23:20:36Z",
   "uogw_collected_at_utc": "2026-10-23T01:33:28Z",
-  "open_meteo_daily": "2026-11-28.json",
+  "open_meteo_daily": "2026-11-29.json",
   "reasons": [
-    "UOGW casey-wu 2026-10-23T01:33:28Z != msds WU 2026-11-29T17:11:08Z"
+    "UOGW casey-wu 2026-10-23T01:33:28Z != msds WU 2026-11-29T23:20:36Z"
   ],
   "host": "github-actions",
   "note": "Replaces Hostinger cron and Grok pipeline health bot."
