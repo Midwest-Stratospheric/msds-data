@@ -61,7 +61,10 @@ def main() -> int:
     q = f"stationId={STATION}&format=json&units=e&numericPrecision=decimal&apiKey={API_KEY}"
     current = fetch_json(f"{base}/observations/current?{q}")
     day = fetch_json(f"{base}/observations/all/1day?{q}")
-    obs = (current.get("observations") or [None])[0] or {}
+    obs = (current.get("observations") or [None])[0]
+    if not obs:
+        print("ERROR: WU current observation is empty.", file=sys.stderr)
+        return 1
     day_rows = day.get("observations") or []
     last = day_rows[-1] if day_rows else {}
     imp = obs.get("imperial") or {}
@@ -69,6 +72,25 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     local = datetime.now(TZ)
     cur = row_from_obs(obs)
+    obs_utc = cur.get("time_utc") or obs.get("obsTimeUtc")
+    if not obs_utc:
+        print("ERROR: WU current observation has no timestamp.", file=sys.stderr)
+        return 1
+    try:
+        obs_dt = datetime.fromisoformat(str(obs_utc).replace("Z", "+00:00"))
+        if obs_dt.tzinfo is None:
+            obs_dt = obs_dt.replace(tzinfo=timezone.utc)
+        age_min = (now - obs_dt).total_seconds() / 60.0
+    except Exception as e:
+        print(f"ERROR: cannot parse WU observation time {obs_utc!r}: {e}", file=sys.stderr)
+        return 1
+    max_age = float(os.environ.get("MAX_OBS_AGE_MINUTES", "90"))
+    if age_min > max_age:
+        print(
+            f"ERROR: WU observation is stale ({age_min:.1f} min old; limit {max_age:.0f} min). time_utc={obs_utc}",
+            file=sys.stderr,
+        )
+        return 1
     last_row = row_from_obs(last) if last else {}
     for key in list(cur.keys()):
         if cur.get(key) is None and last_row.get(key) is not None:
@@ -106,11 +128,29 @@ def main() -> int:
     dated = OUT_DIR / f"{pack['collection']['date']}.json"
     latest = OUT_DIR / "latest.json"
     text = json.dumps(pack, indent=2) + "\n"
+    prev = {}
+    if latest.exists():
+        try:
+            prev = json.loads(latest.read_text(encoding="utf-8"))
+        except Exception:
+            prev = {}
+    prev_cur = (prev.get("current") or {}) if isinstance(prev, dict) else {}
+    data_keys = (
+        "time_utc", "temp_f", "dewpt_f", "humidity_pct", "wind_mph", "gust_mph",
+        "winddir_deg", "pressure_in", "precip_rate_in", "precip_total_in", "uv", "solar_wm2",
+    )
+    unchanged = all(prev_cur.get(k) == cur.get(k) for k in data_keys)
+    if unchanged:
+        print(f"No observation change since {cur.get('time_utc')}; skipping commit files.")
+        print(
+            f"  {STATION_NAME} {cur.get('temp_f')} F  RH {cur.get('humidity_pct')}%  solar {cur.get('solar_wm2')} W/m2  age {age_min:.1f} min"
+        )
+        return 0
     dated.write_text(text, encoding="utf-8")
     latest.write_text(text, encoding="utf-8")
     print(f"Wrote {dated} and {latest}")
     print(
-        f"  {STATION_NAME} {cur.get('temp_f')} F  RH {cur.get('humidity_pct')}%  solar {cur.get('solar_wm2')} W/m2"
+        f"  {STATION_NAME} {cur.get('temp_f')} F  RH {cur.get('humidity_pct')}%  solar {cur.get('solar_wm2')} W/m2  age {age_min:.1f} min"
     )
     return 0
 

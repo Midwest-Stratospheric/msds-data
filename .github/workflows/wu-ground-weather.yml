@@ -6,6 +6,12 @@ on:
     - cron: "7 * * * *"
     - cron: "37 * * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [wu-ground-refresh]
+
+concurrency:
+  group: wu-ground
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -22,6 +28,7 @@ jobs:
         env:
           WU_API_KEY: ${{ secrets.WU_API_KEY }}
           WU_STATION: KILCASEY47
+          MAX_OBS_AGE_MINUTES: "90"
         run: python scripts/fetch_wu_ground_weather.py
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
@@ -29,3 +36,4 @@ jobs:
           file_pattern: ground-weather/wunderground/*.json
           commit_user_name: MSDS Data Bot
           commit_user_email: launchcontrol@midwestsds.com
+          skip_dirty_check: false
