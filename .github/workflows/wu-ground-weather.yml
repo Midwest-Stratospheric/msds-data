@@ -2,9 +2,9 @@ name: WU Aerostratospheric ground station (KILCASEY47)
 
 on:
   schedule:
-    # Two offsets: GitHub can delay or skip a public-repo cron tick for hours.
-    - cron: "20 * * * *"
-    - cron: "50 * * * *"
+    # Hourly at :07 and :37 UTC, off common busy minutes.
+    - cron: "7 * * * *"
+    - cron: "37 * * * *"
   workflow_dispatch:
 
 permissions:
