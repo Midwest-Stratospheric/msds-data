@@ -1,7 +1,7 @@
 {
   "schema": "msds-data.health_report.v1",
   "date_utc": "2026-12-08",
-  "generated_at_utc": "2026-12-08T01:57:21Z",
+  "generated_at_utc": "2026-12-08T06:15:52Z",
   "ok": true,
   "critical_fail": false,
   "status": "ok",
