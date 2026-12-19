@@ -1,0 +1,65 @@
+{
+  "dataset": "Aerostratospheric Fixed Weather Station KILCASEY47",
+  "layer": "ground-weather",
+  "kind": "fixed_ground_station",
+  "station": {
+    "id": "KILCASEY47",
+    "network": "Weather Underground",
+    "name": "Aerostratospheric Fixed Weather Station KILCASEY47",
+    "neighborhood": "Casey",
+    "latitude": 39.296443,
+    "longitude": -87.985145,
+    "elevation_ft": 300.0,
+    "dashboard": "https://www.wunderground.com/dashboard/pws/KILCASEY47"
+  },
+  "source": {
+    "provider": "Weather Underground / The Weather Company",
+    "product": "PWS observations",
+    "station_id": "KILCASEY47",
+    "attribution": "Aerostratospheric Fixed Weather Station KILCASEY47"
+  },
+  "collection": {
+    "date": "2026-12-19",
+    "collected_at_local": "2026-12-19T00:07",
+    "collected_at_utc": "2026-12-19T06:07:36Z"
+  },
+  "current": {
+    "time_local": "2026-12-19 00:07:17",
+    "time_utc": "2026-12-19T06:07:17Z",
+    "temp_f": 35.1,
+    "dewpt_f": 31.6,
+    "heat_index_f": 35.1,
+    "humidity_pct": 87.0,
+    "wind_mph": 2.8,
+    "gust_mph": 5.0,
+    "winddir_deg": 256,
+    "pressure_in": 30.16,
+    "precip_rate_in": 0.0,
+    "precip_total_in": 0.05,
+    "uv": 0.0,
+    "solar_wm2": 36.4,
+    "solar": 36.4,
+    "solar_high_wm2": 36.3
+  },
+  "observations_1day_count": 1,
+  "observations_1day": [
+    {
+      "time_local": "2026-12-19 00:04:17",
+      "time_utc": "2026-12-19T06:04:17Z",
+      "temp_f": 35.1,
+      "dewpt_f": 31.6,
+      "heat_index_f": 35.1,
+      "humidity_pct": 87.0,
+      "wind_mph": 2.8,
+      "gust_mph": 5.0,
+      "winddir_deg": 256,
+      "pressure_in": 30.16,
+      "precip_rate_in": 0.0,
+      "precip_total_in": 0.05,
+      "uv": 0.0,
+      "solar_wm2": 36.3,
+      "solar": 36.3,
+      "solar_high_wm2": 36.3
+    }
+  ]
+}
