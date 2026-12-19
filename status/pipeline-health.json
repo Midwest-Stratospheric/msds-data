@@ -1,17 +1,17 @@
 {
   "schema": "msds-data.pipeline_health.v1",
-  "generated_at_utc": "2026-12-19T16:56:40Z",
+  "generated_at_utc": "2026-12-19T20:13:25Z",
   "ok": false,
   "wu_stale": true,
   "daily_stale": false,
   "uogw_casey_wu_stale": true,
-  "wu_age_hours": 5.03,
+  "wu_age_hours": 8.31,
   "temp_f": 35.1,
   "wu_collected_at_utc": "2026-12-19T11:55:07Z",
   "uogw_collected_at_utc": "2026-10-23T01:33:28Z",
-  "open_meteo_daily": "2026-12-18.json",
+  "open_meteo_daily": "2026-12-19.json",
   "reasons": [
-    "WU age 5.03h > 2.5h",
+    "WU age 8.31h > 2.5h",
     "UOGW casey-wu 2026-10-23T01:33:28Z != msds WU 2026-12-19T11:55:07Z"
   ],
   "host": "github-actions",
