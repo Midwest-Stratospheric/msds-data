@@ -1,17 +1,15 @@
 {
   "schema": "msds-data.wu_health.v1",
-  "generated_at_utc": "2026-12-20T20:19:05Z",
-  "ok": false,
-  "critical_fail": true,
-  "status": "stale",
-  "reasons": [
-    "age 32.4h > 2.5h"
-  ],
-  "age_hours": 32.4,
+  "generated_at_utc": "2026-12-20T23:51:51Z",
+  "ok": true,
+  "critical_fail": false,
+  "status": "ok",
+  "reasons": [],
+  "age_hours": 1.12,
   "station": "KILCASEY47",
-  "temp_f": 35.1,
-  "humidity_pct": 87.0,
-  "solar_wm2": 36.4,
+  "temp_f": 32.0,
+  "humidity_pct": 0.0,
+  "solar_wm2": 0.0,
   "redispatch_workflow": "wu-ground-weather.yml",
   "host": "github-actions",
   "note": "Replaces Hostinger cron for WU PWS ingest health."
