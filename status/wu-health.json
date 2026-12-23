@@ -1,16 +1,16 @@
 {
   "schema": "msds-data.wu_health.v1",
-  "generated_at_utc": "2026-12-23T06:34:52Z",
+  "generated_at_utc": "2026-12-23T14:23:16Z",
   "ok": false,
   "critical_fail": true,
   "status": "stale",
   "reasons": [
-    "age 3.7h > 2.5h"
+    "age 3.6h > 2.5h"
   ],
-  "age_hours": 3.73,
+  "age_hours": 3.6,
   "station": "KILCASEY47",
-  "temp_f": 32.0,
-  "humidity_pct": 0.0,
+  "temp_f": 50.5,
+  "humidity_pct": 97.0,
   "solar_wm2": 0.0,
   "redispatch_workflow": "wu-ground-weather.yml",
   "host": "github-actions",
