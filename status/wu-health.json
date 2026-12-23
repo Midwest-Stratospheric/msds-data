@@ -1,11 +1,13 @@
 {
   "schema": "msds-data.wu_health.v1",
-  "generated_at_utc": "2026-12-22T23:57:58Z",
-  "ok": true,
-  "critical_fail": false,
-  "status": "ok",
-  "reasons": [],
-  "age_hours": 1.58,
+  "generated_at_utc": "2026-12-23T06:34:52Z",
+  "ok": false,
+  "critical_fail": true,
+  "status": "stale",
+  "reasons": [
+    "age 3.7h > 2.5h"
+  ],
+  "age_hours": 3.73,
   "station": "KILCASEY47",
   "temp_f": 32.0,
   "humidity_pct": 0.0,
