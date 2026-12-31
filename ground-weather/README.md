@@ -16,7 +16,7 @@ These records provide continuous local meteorological context that complements h
 - **Meteorology**: [Open-Meteo](https://open-meteo.com/) (free, no API key, CC BY 4.0)
 - **Radiation**: co-located GQ GMC-800 fixed station, published as a UOGW layer  
   [`layers/ground/casey/gmc-800/latest.json`](https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather/blob/main/layers/ground/casey/gmc-800/latest.json)
-- **Visual desk**: [xDataHub](https://www.midwestsds.com/msds-data-hub.html)
+- **Visual desk**: [xDataHub](https://www.aerostratospheric.com/msds-data-hub.html)
 - **Update frequency**: Daily automated collection of current conditions + daily summary + attached radiation stats when the UOGW product is present
 
 ## File Structure
@@ -42,7 +42,7 @@ Units are US customary (fahrenheit, mph, inches) for meteorology. Radiation stay
 
 Weather data © Open-Meteo. Please attribute Open-Meteo when using the raw meteorological values.
 
-Radiation layer © Aerostratospheric / UOGW. Instrument: GQ Electronics GMC-800. Credit **Unified Open Global Weather (UOGW)** and link [xDataHub](https://www.midwestsds.com/msds-data-hub.html) when reusing the radiation block.
+Radiation layer © Aerostratospheric / UOGW. Instrument: GQ Electronics GMC-800. Credit **Unified Open Global Weather (UOGW)** and link [xDataHub](https://www.aerostratospheric.com/msds-data-hub.html) when reusing the radiation block.
 
 Dataset compilation and daily archival by **Midwest Stratospheric Data Systems**, Casey, Illinois.
 
@@ -53,4 +53,4 @@ Open for research, education, and public use with attribution to Midwest Stratos
 ---
 
 **Midwest Stratospheric Data Systems**  
-Casey, Illinois | [midwestsds.com](https://www.midwestsds.com)
+Casey, Illinois | [www.aerostratospheric.com](https://www.aerostratospheric.com)

@@ -52,7 +52,7 @@
     "available": true,
     "layer": "UOGW",
     "credit": "Unified Open Global Weather (UOGW)",
-    "xdatahub": "https://www.midwestsds.com/msds-data-hub.html",
+    "xdatahub": "https://www.aerostratospheric.com/msds-data-hub.html",
     "source_url": "https://raw.githubusercontent.com/Midwest-Stratospheric/Unified-Open-Global-Weather/main/layers/ground/casey/gmc-800/latest.json",
     "station_id": "MSDS-GMC800-CASEY",
     "instrument": "GQ Electronics GMC-800",

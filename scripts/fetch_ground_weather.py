@@ -96,7 +96,7 @@ def radiation_block(gmc: dict | None) -> dict:
         "available": True,
         "layer": "UOGW",
         "credit": "Unified Open Global Weather (UOGW)",
-        "xdatahub": "https://www.midwestsds.com/msds-data-hub.html",
+        "xdatahub": "https://www.aerostratospheric.com/msds-data-hub.html",
         "source_url": GMC800_URL,
         "station_id": (gmc.get("site") or {}).get("id", "MSDS-GMC800-CASEY"),
         "instrument": "GQ Electronics GMC-800",

@@ -53,7 +53,7 @@
     "raw_log": "https://github.com/Midwest-Stratospheric/xliveflights-data/blob/main/2026-11-19-project-bloom-experimental/eagle-flight-computer/pbe-eagle-flight-computer-2026-11-19.txt",
     "clean_csv": "https://github.com/Midwest-Stratospheric/xliveflights-data/blob/main/2026-11-19-project-bloom-experimental/eagle-flight-computer/pbe-eagle-flight-computer-2026-11-19-clean.csv"
   },
-  "flight_page": "https://www.midwestsds.com/project-bloom-experimental.html",
+  "flight_page": "https://www.aerostratospheric.com/project-bloom-experimental.html",
   "notes": "Project B. Experimental. Launch 2216Z from Round Rock, Texas; peak GPS altitude 98,717 ft (30,089 m) at 0011Z from the Eagle flight computer; last logged row 0034Z; payload landed west of Bryan, Texas. Lowest Eagle sensor temperature -39.2 C.",
   "published_at": "2026-11-21T20:20:00Z"
 }

@@ -4,9 +4,9 @@ Public atmospheric and stratospheric data releases from **Aerostratospheric** hi
 
 ## Operation Canis Major
 
-<img src="https://www.midwestsds.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
+<img src="https://www.aerostratospheric.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
 
-This project is part of [Operation Canis Major](https://www.midwestsds.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.midwestsds.com/operation-canis-major.html
+This project is part of [Operation Canis Major](https://www.aerostratospheric.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.aerostratospheric.com/operation-canis-major.html
 
 ## Purpose
 
@@ -53,7 +53,7 @@ Daily surface weather observations automatically archived as **Aerostratospheric
 
 ## Collaborate on this data
 
-These files feed xDataHub, our public open atmospheric data dashboard at https://www.midwestsds.com/msds-data-hub.html, and the wider UOGW commons (API docs: https://www.midwestsds.com/data/v1/api.html). Flown packages so far include the Sep 12, 2026 x1Albatross envelope check (burst 59,000 ft) and the Sep 19, 2026 X2Griffon maiden flight (burst 90,356 ft); see https://www.midwestsds.com/flights.html.
+These files feed xDataHub, our public open atmospheric data dashboard at https://www.aerostratospheric.com/msds-data-hub.html, and the wider UOGW commons (API docs: https://www.aerostratospheric.com/data/v1/api.html). Flown packages so far include the Sep 12, 2026 x1Albatross envelope check (burst 59,000 ft) and the Sep 19, 2026 X2Griffon maiden flight (burst 90,356 ft); see https://www.aerostratospheric.com/flights.html.
 
 If you work on soundings, surface stations, or classroom data projects and see a fit for data collaboration, email space@aerostratospheric.com or book a 15 minute intro at https://calendly.com/aerostratospheric/15min
 
@@ -71,4 +71,4 @@ Data is intended for open use with attribution to Aerostratospheric. Ground weat
 
 **Aerostratospheric**  
 Casey, Illinois | NASA GLOBE registered  
-[midwestsds.com](https://www.midwestsds.com)
+[www.aerostratospheric.com](https://www.aerostratospheric.com)
