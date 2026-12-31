@@ -1,0 +1,58 @@
+name: Aerostratospheric HRRR forecast (dynamical.org)
+
+on:
+  schedule:
+    # Every 3 hours. HRRR 48-hour forecasts are issued every 6 hours;
+    # intermediate checks pick up newly ingested runs sooner.
+    - cron: "23 2-23/3 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Regenerate the current forecast even if it is already published"
+        required: false
+        default: true
+        type: boolean
+
+concurrency:
+  group: hrrr-forecast
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  forecast:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: hrrr-forecast/requirements.txt
+
+      - name: Install pinned dependencies
+        run: python -m pip install -r hrrr-forecast/requirements.txt
+
+      - name: Build and publish forecast
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then
+            python hrrr-forecast/publish.py --force
+          else
+            python hrrr-forecast/publish.py
+          fi
+
+      - name: Enable scheduled workflow
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/hrrr-forecast.yml/enable"
+
+      - name: Record default-branch keepalive
+        if: always()
+        run: python hrrr-forecast/keepalive.py
