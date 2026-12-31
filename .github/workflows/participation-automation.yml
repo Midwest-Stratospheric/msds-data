@@ -1,0 +1,44 @@
+name: Aerostratospheric Participation Feed Automation
+
+on:
+  schedule:
+    # Runs every 6 hours (00:15, 06:15, 12:15, 18:15 UTC) for free on GitHub Actions
+    - cron: "15 0,6,12,18 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: participation-feed
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update-participation-feed:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build daily participation feed from live telemetry and ground weather
+        run: python3 participation/build_participation_feed.py
+      - name: Commit updated feed if changed
+        run: |
+          git config user.name "Aerostratospheric Automation"
+          git config user.email "launchcontrol@aerostratospheric.com"
+          git add participation/daily-feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(participation): refresh automated daily feed"
+            git push
+          else
+            echo "No changes to participation/daily-feed.json"
+          fi
+      - name: Keep scheduled workflow active
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/participation-automation.yml/enable" || true
