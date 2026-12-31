@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "Aerostratospheric Incorporated",
+  "generated_at": "2026-12-31T21:56:16Z",
+  "automation": "GitHub Actions (Midwest-Stratospheric/msds-data)",
+  "telemetry_stats": {
+    "peak_verified_alt_ft": 98717,
+    "peak_mission": "Project Bloom (Nov 19, 2026)",
+    "bloom_samples": 1570,
+    "open_datasets": 12,
+    "updated_utc": "2026-12-31T21:56:16Z",
+    "source": "github_actions"
+  },
+  "missions": [
+    {
+      "id": "xstork-2027-01",
+      "title": "Next xStork High Altitude Science Flight",
+      "status": "open",
+      "launch_site": "Casey, Illinois Launch Site",
+      "target_window": "Upcoming 2027 Launch Window",
+      "description": "Predict burst altitude, average ascent rate, and landing distance for our next scheduled xStork high altitude balloon mission. Entries score automatically once flight telemetry publishes to our open data archive.",
+      "actual": null
+    },
+    {
+      "id": "project-bloom-2026-11-19",
+      "title": "Project Bloom Telemetry Challenge",
+      "status": "replay",
+      "launch_site": "Central Texas Launch Site",
+      "target_window": "Flown Nov 19, 2026 (Instant Telemetry Scoring)",
+      "description": "Test your stratospheric forecasting against our real November 19, 2026 Project Bloom flight log. Your entry scores automatically against the verified onboard telemetry record.",
+      "actual": {
+        "burst_alt_ft": 98717,
+        "ascent_mps": 5.2,
+        "landing_miles": 42.0,
+        "min_temp_c": -39.2,
+        "samples": 1570,
+        "source": "/data/flight-logs/project-bloom-2026-11-19.csv"
+      }
+    },
+    {
+      "id": "x2griffon-maiden-2026-09-19",
+      "title": "X2Griffon Maiden Science Flight Challenge",
+      "status": "replay",
+      "launch_site": "Illinois Launch Site",
+      "target_window": "Flown Sep 19, 2026 (Instant Telemetry Scoring)",
+      "description": "Forecast the burst altitude, ascent profile, and drift distance of the X2Griffon maiden science flight into Vigo County, Indiana. Instant automated scoring.",
+      "actual": {
+        "burst_alt_ft": 90356,
+        "ascent_mps": 4.8,
+        "landing_miles": 28.5,
+        "min_temp_c": -52.0,
+        "source": "/flights.html#x2-maiden"
+      }
+    }
+  ],
+  "daily_question": {
+    "id": "casey-solar",
+    "source": "Live Casey, IL Ground Weather Station",
+    "question": "Our Casey, IL ground station recently measured 174 W/m2 of solar irradiance. Why does solar heating become an important thermal factor for payloads above 80,000 feet?",
+    "choices": [
+      "The air is so thin that convective cooling drops sharply while sunlight remains intense",
+      "Sunlight disappears above 50,000 feet",
+      "Water vapor traps heat at 90,000 feet",
+      "Payloads only experience heat after landing"
+    ],
+    "correct_idx": 0,
+    "explanation": "At stratospheric altitudes, air density is only a small fraction of sea level density, so sunlit payload surfaces warm quickly while shaded sides radiate heat into space.",
+    "date": "2026-12-31",
+    "live_context": {
+      "casey_temp_f": 32.9,
+      "casey_pressure_inhg": 30.14,
+      "casey_wind_mph": 3.3,
+      "casey_humidity_pct": 93,
+      "casey_solar_wm2": 174
+    }
+  }
+}
