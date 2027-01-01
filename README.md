@@ -72,3 +72,10 @@ Data is intended for open use with attribution to Aerostratospheric. Ground weat
 **Aerostratospheric**  
 Casey, Illinois | NASA GLOBE registered  
 [www.aerostratospheric.com](https://www.aerostratospheric.com)
+
+
+## Related Aerostratospheric pages
+
+- [Data Hub](https://www.aerostratospheric.com/msds-data-hub.html)
+- [Guides](https://www.aerostratospheric.com/guides.html)
+- [Data handling and publication SOP](https://www.aerostratospheric.com/sop-ops-006-data-handling-and-publication.html)
