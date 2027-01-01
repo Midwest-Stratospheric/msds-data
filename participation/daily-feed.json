@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "provider": "Aerostratospheric Incorporated",
-  "generated_at": "2026-12-31T21:56:16Z",
+  "generated_at": "2027-01-01T06:52:00Z",
   "automation": "GitHub Actions (Midwest-Stratospheric/msds-data)",
   "telemetry_stats": {
     "peak_verified_alt_ft": 98717,
     "peak_mission": "Project Bloom (Nov 19, 2026)",
     "bloom_samples": 1570,
     "open_datasets": 12,
-    "updated_utc": "2026-12-31T21:56:16Z",
+    "updated_utc": "2027-01-01T06:52:00Z",
     "source": "github_actions"
   },
   "missions": [
@@ -54,21 +54,21 @@
     }
   ],
   "daily_question": {
-    "id": "casey-solar",
+    "id": "casey-pressure",
     "source": "Live Casey, IL Ground Weather Station",
-    "question": "Our Casey, IL ground station recently measured 174 W/m2 of solar irradiance. Why does solar heating become an important thermal factor for payloads above 80,000 feet?",
+    "question": "Our Casey, IL ground station recently logged 30.12 inHg surface pressure and 32.9 F. What happens to a latex high altitude balloon as outside air pressure drops during ascent?",
     "choices": [
-      "The air is so thin that convective cooling drops sharply while sunlight remains intense",
-      "Sunlight disappears above 50,000 feet",
-      "Water vapor traps heat at 90,000 feet",
-      "Payloads only experience heat after landing"
+      "It shrinks as the air gets colder",
+      "It expands until the latex stretches past its burst diameter",
+      "It stays the exact same volume all the way to space",
+      "It sinks back down once pressure passes 500 hPa"
     ],
-    "correct_idx": 0,
-    "explanation": "At stratospheric altitudes, air density is only a small fraction of sea level density, so sunlit payload surfaces warm quickly while shaded sides radiate heat into space.",
-    "date": "2026-12-31",
+    "correct_idx": 1,
+    "explanation": "As atmospheric pressure falls exponentially with altitude, the lifting gas inside expands until the balloon stretches to its burst diameter in the stratosphere.",
+    "date": "2027-01-01",
     "live_context": {
       "casey_temp_f": 32.9,
-      "casey_pressure_inhg": 30.14,
+      "casey_pressure_inhg": 30.12,
       "casey_wind_mph": 3.3,
       "casey_humidity_pct": 93,
       "casey_solar_wm2": 174
