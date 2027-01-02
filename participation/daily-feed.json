@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "provider": "Aerostratospheric Incorporated",
-  "generated_at": "2027-01-01T19:51:04Z",
+  "generated_at": "2027-01-02T06:08:57Z",
   "automation": "GitHub Actions (Midwest-Stratospheric/msds-data)",
   "telemetry_stats": {
     "peak_verified_alt_ft": 98717,
     "peak_mission": "Project Bloom (Nov 19, 2026)",
     "bloom_samples": 1570,
     "open_datasets": 12,
-    "updated_utc": "2027-01-01T19:51:04Z",
+    "updated_utc": "2027-01-02T06:08:57Z",
     "source": "github_actions"
   },
   "missions": [
@@ -54,24 +54,24 @@
     }
   ],
   "daily_question": {
-    "id": "casey-pressure",
-    "source": "Live Casey, IL Ground Weather Station",
-    "question": "Our Casey, IL ground station recently logged 30.08 inHg surface pressure and 58.5 F. What happens to a latex high altitude balloon as outside air pressure drops during ascent?",
+    "id": "bloom-cold",
+    "source": "Project Bloom Verified Telemetry Log (2026-11-19)",
+    "question": "Onboard sensors during Project Bloom recorded temperatures dropping to -39.2 degrees C. Which atmospheric boundary marks the coldest transition zone before stratospheric warming begins?",
     "choices": [
-      "It shrinks as the air gets colder",
-      "It expands until the latex stretches past its burst diameter",
-      "It stays the exact same volume all the way to space",
-      "It sinks back down once pressure passes 500 hPa"
+      "The boundary layer at 1,000 feet",
+      "The tropopause",
+      "The exosphere",
+      "The sea surface layer"
     ],
     "correct_idx": 1,
-    "explanation": "As atmospheric pressure falls exponentially with altitude, the lifting gas inside expands until the balloon stretches to its burst diameter in the stratosphere.",
-    "date": "2027-01-01",
+    "explanation": "The tropopause separates the turbulent troposphere from the stable stratosphere and typically holds the coldest temperatures encountered during a balloon ascent.",
+    "date": "2027-01-02",
     "live_context": {
-      "casey_temp_f": 58.5,
-      "casey_pressure_inhg": 30.08,
-      "casey_wind_mph": 5.3,
-      "casey_humidity_pct": 54,
-      "casey_solar_wm2": 112
+      "casey_temp_f": 45.3,
+      "casey_pressure_inhg": 30.15,
+      "casey_wind_mph": 3.7,
+      "casey_humidity_pct": 76,
+      "casey_solar_wm2": 0
     }
   }
 }
