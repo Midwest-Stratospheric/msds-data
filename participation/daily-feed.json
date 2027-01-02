@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "provider": "Aerostratospheric Incorporated",
-  "generated_at": "2027-01-02T06:08:57Z",
+  "generated_at": "2027-01-02T13:41:45Z",
   "automation": "GitHub Actions (Midwest-Stratospheric/msds-data)",
   "telemetry_stats": {
     "peak_verified_alt_ft": 98717,
     "peak_mission": "Project Bloom (Nov 19, 2026)",
     "bloom_samples": 1570,
     "open_datasets": 12,
-    "updated_utc": "2027-01-02T06:08:57Z",
+    "updated_utc": "2027-01-02T13:41:45Z",
     "source": "github_actions"
   },
   "missions": [
@@ -67,10 +67,10 @@
     "explanation": "The tropopause separates the turbulent troposphere from the stable stratosphere and typically holds the coldest temperatures encountered during a balloon ascent.",
     "date": "2027-01-02",
     "live_context": {
-      "casey_temp_f": 45.3,
-      "casey_pressure_inhg": 30.15,
-      "casey_wind_mph": 3.7,
-      "casey_humidity_pct": 76,
+      "casey_temp_f": 36.3,
+      "casey_pressure_inhg": 30.26,
+      "casey_wind_mph": 0.0,
+      "casey_humidity_pct": 84,
       "casey_solar_wm2": 0
     }
   }
