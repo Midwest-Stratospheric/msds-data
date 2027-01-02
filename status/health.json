@@ -1,20 +1,20 @@
 {
   "schema": "msds-data.health_report.v1",
   "date_utc": "2027-01-02",
-  "generated_at_utc": "2027-01-02T00:10:50Z",
+  "generated_at_utc": "2027-01-02T18:21:54Z",
   "ok": true,
   "critical_fail": false,
   "status": "ok",
   "reasons": [],
-  "checked_file": "ground-weather/daily/2027-01-01.json",
+  "checked_file": "ground-weather/daily/2027-01-02.json",
   "available_dates": [
-    "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "redispatch_workflow": "daily-ground-weather.yml",
   "alert_pr_branch": "ops/msds-data-health-alert",
