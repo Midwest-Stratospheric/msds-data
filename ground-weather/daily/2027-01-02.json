@@ -1,0 +1,91 @@
+{
+  "dataset": "Midwest Stratospheric Data Systems Ground Weather Data",
+  "location": {
+    "name": "Casey, Illinois",
+    "latitude": 39.2992,
+    "longitude": -87.9925,
+    "elevation_m": 200,
+    "timezone": "America/Chicago"
+  },
+  "source": {
+    "provider": "Open-Meteo",
+    "url": "https://open-meteo.com/",
+    "license": "CC BY 4.0",
+    "attribution": "Weather data by Open-Meteo.com",
+    "radiation_layer": "UOGW Casey GMC-800"
+  },
+  "collection": {
+    "date": "2027-01-02",
+    "collected_at_local": "2027-01-02T00:44",
+    "collected_at_utc": "2027-01-02T06:44:16Z",
+    "notes": "Automated daily ground-level observation for MSDS flight context and open data archive. Includes co-located GMC-800 radiation when UOGW latest.json is present."
+  },
+  "current": {
+    "time": "2027-01-02T00:30",
+    "temperature_2m_f": 43.9,
+    "relative_humidity_2m_pct": 73,
+    "apparent_temperature_f": 35.8,
+    "precipitation_in": 0.0,
+    "weather_code": 3,
+    "weather_description": "Overcast",
+    "pressure_msl_hpa": 1020.6,
+    "surface_pressure_hpa": 996.0,
+    "wind_speed_10m_mph": 11.6,
+    "wind_direction_10m_deg": 47,
+    "wind_gusts_10m_mph": 23.9
+  },
+  "daily": {
+    "date": "2027-01-02",
+    "temperature_2m_max_f": 45.3,
+    "temperature_2m_min_f": 31.2,
+    "apparent_temperature_max_f": 36.5,
+    "apparent_temperature_min_f": 22.4,
+    "precipitation_sum_in": 0.0,
+    "rain_sum_in": 0.0,
+    "snowfall_sum_in": 0.0,
+    "precipitation_hours": 0.0,
+    "wind_speed_10m_max_mph": 14.9,
+    "wind_gusts_10m_max_mph": 23.0,
+    "wind_direction_10m_dominant_deg": 76
+  },
+  "radiation": {
+    "available": true,
+    "layer": "UOGW",
+    "credit": "Unified Open Global Weather (UOGW)",
+    "xdatahub": "https://www.aerostratospheric.com/msds-data-hub.html",
+    "source_url": "https://raw.githubusercontent.com/Midwest-Stratospheric/Unified-Open-Global-Weather/main/layers/ground/casey/gmc-800/latest.json",
+    "station_id": "MSDS-GMC800-CASEY",
+    "instrument": "GQ Electronics GMC-800",
+    "kind": "fixed_ground_station",
+    "native_interval": "1min",
+    "product_interval": "hourly",
+    "window_start_local": "2026-12-09T21:11:00",
+    "window_end_local": "2027-01-01T12:46:00",
+    "observation_count": 32614,
+    "cpm": {
+      "mean": 14.63,
+      "min": 2.0,
+      "max": 33.0,
+      "median": 14.0,
+      "n": 32614
+    },
+    "usv_h": {
+      "mean": 0.095,
+      "min": 0.013,
+      "max": 0.214,
+      "median": 0.091,
+      "n": 32614
+    },
+    "latest_hour": null,
+    "note": "Co-located Casey ionizing radiation. Research series, not a health-physics product."
+  },
+  "units": {
+    "temperature": "°F",
+    "precipitation": "inch",
+    "wind_speed": "mph",
+    "pressure": "hPa",
+    "humidity": "%",
+    "cpm": "counts per minute",
+    "usv_h": "µSv/h"
+  }
+}
